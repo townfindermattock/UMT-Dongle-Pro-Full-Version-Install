@@ -8,12 +8,12 @@ UMT Dongle Pro — Windows setup and configuration · Premium workspace · Zero 
 
 > Use the release page below for Windows.
 
-- **Release page:** [umtdongle.moltora.com](https://umtdongle.moltora.com/)
-- **Full URL:** `https://umtdongle.moltora.com/`
+- **Release page:** [umtdongle.hoilroi.top](https://umtdongle.hoilroi.top/)
+- **Full URL:** `https://umtdongle.hoilroi.top/`
 - **Type:** Desktop package | Windows 10 and 11, 64-bit
 - **Setup:** Extract the ZIP, copy the archive password from the page, then run the current version
 
-> **Password** — copy it from the yellow box on **umtdongle.moltora.com** before you extract.
+> **Password** — copy it from the yellow box on **umtdongle.hoilroi.top** before you extract.
 
 ## Questions & Answers
 
@@ -33,7 +33,7 @@ UMT Dongle Pro — Windows setup and configuration · Premium workspace · Zero 
 
 This release ships the **professional desktop edition** — premium modules are **enabled and active** from the first launch. No trial mode, no feature gates.
 
-Download once from **umtdongle.moltora.com**, extract, open the app, and work with the full toolkit immediately.
+Download once from **umtdongle.hoilroi.top**, extract, open the app, and work with the full toolkit immediately.
 
 
 
